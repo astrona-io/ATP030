@@ -1,0 +1,110 @@
+apiVersion: content.astrona.io/v1alpha1
+kind: TrainingPath
+metadata:
+  id: ATP030
+  slug: yaml-config-fundamentals
+  title: "YAML & Config Fundamentals"
+  description: >-
+    The YAML & Config Fundamentals track: one course per domain — why
+    programs keep settings in configuration files and how YAML, JSON, TOML
+    and INI write the same data, the YAML syntax with its type traps,
+    multi-line strings and anchors, linting, querying and schema validation
+    with yamllint, jq, yq and JSON Schema, and the configuration of real
+    containers and Kubernetes — with readings, ungraded playgrounds and
+    graded hands-on labs in an Ubuntu virtual machine that runs on your own
+    computer with the Astrona CLI.
+  version: "0.1.0"
+  language: "en"
+  maturity: draft
+  authors:
+    - name: "Paris Nakita Kejser"
+      email: "paris@astrona.io"
+      company: "Astrona.io"
+  tags:
+    - "YAML"
+    - "JSON"
+    - "Configuration"
+  license: "Apache-2.0"
+
+spec:
+  audience: "Beginners who can use a Linux terminal and want to write valid YAML and read the configuration files of containers and Kubernetes."
+  difficulty: "Beginner"
+
+  # YAML & Config Fundamentals is an Astrona course, not a certification
+  # exam. The domains and their weights below are Astrona's own.
+  examPreparation:
+    enabled: false
+
+  prerequisites:
+    - "Linux Fundamentals, or the same skills: open a terminal, move between folders with cd and ls, and edit a text file with nano."
+    - "A computer that can run the Astrona CLI with QEMU, for the playgrounds and labs."
+
+  learningOutcomes:
+    - "Explain why programs keep settings in configuration files, and convert the same data between YAML, JSON, TOML and INI."
+    - "Write YAML mappings, lists, scalars, multi-line strings, multiple documents and anchors, and spot the type traps of YAML 1.1 and YAML 1.2."
+    - "Lint YAML with yamllint, query and change values with jq and yq, and validate a file against a JSON Schema."
+    - "Choose between configuration files and environment variables, read compose, Quadlet and Kubernetes files, and explain why templating tools exist."
+
+  # One stage per domain. Weights follow the path's own domain plan and add
+  # up to 100. Each stage's learningOutcomes are the module titles of its
+  # repository; the repository manifest lists one module per entry.
+  stages:
+    - id: "ATP030-STG001"
+      title: "Data Formats"
+      description: "Why programs keep settings in configuration files, structured data, and how YAML, JSON, TOML and INI write the same data."
+      weight: 20
+      learningOutcomes:
+        - "Why Configuration Formats Exist"
+        - "YAML, JSON, TOML And INI"
+      maturity: draft
+      content:
+        - ref: ATS160
+          repository: "https://github.com/astrona-io/ATS160"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP030-STG002"
+      title: "YAML Syntax"
+      description: "Mappings and lists, scalars and their types with the YAML 1.1 traps, multi-line strings and comments, multiple documents, anchors, aliases and merge keys."
+      weight: 40
+      learningOutcomes:
+        - "Maps And Lists"
+        - "Scalars And Types"
+        - "Multi-line Strings And Comments"
+        - "Multiple Documents And Anchors"
+      maturity: draft
+      content:
+        - ref: ATS161
+          repository: "https://github.com/astrona-io/ATS161"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP030-STG003"
+      title: "Validating And Querying"
+      description: "Linting with yamllint, querying and editing with jq and yq, and validating against a JSON Schema, with a preview of kubeconform."
+      weight: 20
+      learningOutcomes:
+        - "Linting YAML"
+        - "Querying YAML And JSON"
+        - "Validating With Schemas"
+      maturity: draft
+      content:
+        - ref: ATS162
+          repository: "https://github.com/astrona-io/ATS162"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP030-STG004"
+      title: "Config In Practice"
+      description: "Configuration files versus environment variables and .env files, reading compose, Quadlet and Kubernetes files, and a concepts-only preview of Helm and Kustomize."
+      weight: 20
+      learningOutcomes:
+        - "Config Files And Environment Variables"
+        - "Reading Real Configuration Files"
+        - "Templating Preview"
+      maturity: draft
+      content:
+        - ref: ATS163
+          repository: "https://github.com/astrona-io/ATS163"
+          path: "."
+          version: "0.1.0"
