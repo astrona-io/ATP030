@@ -10,7 +10,7 @@ An Astrona **training path**: a course track that groups training series
 (`ATSxxx`) as its domains. Each stage in `path.yaml` is one domain and points
 at the repository that teaches it. YAML & Config Fundamentals is an Astrona
 course, not a certification exam, so the domains and weights are Astrona's
-own and `examPreparation` is off. It belongs to the Core Concepts group .
+own and `examPreparation` is off. It belongs to the Core Concepts group.
 It builds on Linux Fundamentals.
 
 The learner writes valid YAML, spots its common traps, and reads the config
