@@ -18,10 +18,10 @@ files used in containers and Kubernetes.
 
 | Stage | Domain | Weight | Content | Status |
 | --- | --- | --- | --- | --- |
-| STG001 | Data Formats | 20 % | [ATS160](https://github.com/astrona-io/ATS160) | Draft, labs not yet run with `astrona test` |
-| STG002 | YAML Syntax | 40 % | [ATS161](https://github.com/astrona-io/ATS161) | Draft, labs not yet run with `astrona test` |
-| STG003 | Validating And Querying | 20 % | [ATS162](https://github.com/astrona-io/ATS162) | Draft, labs not yet run with `astrona test` |
-| STG004 | Config In Practice | 20 % | [ATS163](https://github.com/astrona-io/ATS163) | Draft, labs not yet run with `astrona test` |
+| STG001 | Data Formats | 20 % | [ATS160](https://github.com/astrona-io/ATS160) | Alpha, labs not yet run with `astrona test` |
+| STG002 | YAML Syntax | 40 % | [ATS161](https://github.com/astrona-io/ATS161) | Alpha, labs not yet run with `astrona test` |
+| STG003 | Validating And Querying | 20 % | [ATS162](https://github.com/astrona-io/ATS162) | Alpha, labs not yet run with `astrona test` |
+| STG004 | Config In Practice | 20 % | [ATS163](https://github.com/astrona-io/ATS163) | Alpha, labs not yet run with `astrona test` |
 
 The course teaches YAML 1.2 and shows where tools that follow YAML 1.1, such
 as PyYAML, read values differently. Labs and playgrounds run in an Ubuntu

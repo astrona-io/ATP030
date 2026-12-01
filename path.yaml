@@ -15,7 +15,7 @@ metadata:
     computer with the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -56,7 +56,7 @@ spec:
       learningOutcomes:
         - "Why Configuration Formats Exist"
         - "YAML, JSON, TOML And INI"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS160
           repository: "https://github.com/astrona-io/ATS160"
@@ -72,7 +72,7 @@ spec:
         - "Scalars And Types"
         - "Multi-line Strings And Comments"
         - "Multiple Documents And Anchors"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS161
           repository: "https://github.com/astrona-io/ATS161"
@@ -87,7 +87,7 @@ spec:
         - "Linting YAML"
         - "Querying YAML And JSON"
         - "Validating With Schemas"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS162
           repository: "https://github.com/astrona-io/ATS162"
@@ -102,7 +102,7 @@ spec:
         - "Config Files And Environment Variables"
         - "Reading Real Configuration Files"
         - "Templating Preview"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS163
           repository: "https://github.com/astrona-io/ATS163"
